@@ -1,9 +1,11 @@
 ! Title: CyberSpark's Custom Blocklist
 ! Description: Custom DNS blocklist for AdGuard Home
-! Last modified: 2026-10-27
+! Last modified: 2026-12-14
 !
 ! ==================================================
 ! General blocks
 ! ==================================================
+||astrowarp.net^
+||goodcloud.xyz^
 ||proxystream.st^
 !
