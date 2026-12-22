@@ -1,12 +1,14 @@
 ! Title: CyberSpark's Custom Allowlist
 ! Description: Custom DNS allowlist for AdGuard Home
-! Last modified: 2026-11-21
+! Last modified: 2026-12-22
 !
 ! --- Notes on whitelisted domains ---
 ! vlscppe.microsoft.com - Windows QuickAssist helper security check (CNAMEs to ThreatMetrix, blocked by Hagezi PRO++)
 ! --- End of notes ---
 !
 @@||analytics.google.com^
+@@||analyticssuitefrontend-pa.googleapis.com^
+@@||analyticssuitefrontend-pa.clients6.google.com^
 @@||api.rollbar.com^
 @@||asendia.com^
 @@||campaignmonitor.com^
@@ -25,7 +27,6 @@
 @@||jaketech.co.uk^
 @@||leadfeeder.com^
 @@||logger.renpho.com^
-@@||loritrainingstate.com^
 @@||mailerlite.com^
 @@||mailjet.com^
 @@||namecheap.com^
